@@ -1,0 +1,17 @@
+{
+  "_説明": "Archicad AI操作キットの設定。値を変えたら 記録/ に理由を1行残す。",
+  "chunk_size": 300,
+  "pause_between_chunks": 0.2,
+  "timeout_read": 300,
+  "timeout_write": 600,
+  "timeout_save": 1800,
+  "port_range": [19723, 19744],
+  "write_markers": ["01_作業PLN", "_検証コピー", "_試作"],
+  "std_prefixes": ["STD-", "STD_"],
+  "element_types": ["Wall", "Column", "Beam", "Slab", "Roof", "Shell", "Stair", "Railing", "CurtainWall",
+                    "Window", "Door", "Opening", "Object", "Lamp", "Zone", "Mesh", "Morph"],
+  "attribute_types": ["Layer", "LayerCombination", "Line", "Fill", "Composite", "Surface", "BuildingMaterial",
+                      "Profile", "PenTable", "ZoneCategory"],
+  "probe_readonly_commands": ["GetAddOnVersion", "GetProjectInfo", "GetStories", "GetHotlinks", "GetCurrentWindowType",
+                              "GetDatabases", "GetAllProperties"]
+}
